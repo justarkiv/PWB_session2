@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulaire HTML - Exercice</title>
+</head>
+<body>
+
+    <h1>Formulaire d'exemple</h1>
+
+    <form action="process.php" method="post">
+
+        <!-- Texte court -->
+        <label for="nom">Nom :</label><br>
+        <input type="text" id="nom" name="nom"><br><br>
+
+        <!-- Texte long -->
+        <label for="commentaire">Commentaire :</label><br>
+        <textarea id="commentaire" name="commentaire" rows="4" cols="40"></textarea><br><br>
+
+        <!-- Date -->
+        <label for="date">Date de naissance :</label><br>
+        <input type="date" id="date" name="date"><br><br>
+
+        <!-- URL -->
+        <label for="site">Site web :</label><br>
+        <input type="url" id="site" name="site" placeholder="https://www.google.com/?client=safari&zx=1767951570859&no_sw_cr=1"><br><br>
+
+        <!-- Nombre -->
+        <label for="age">Âge :</label><br>
+        <input type="number" id="age" name="age"><br><br>
+
+        <!-- Choix : liste déroulante -->
+        <label for="categorie">Catégorie :</label><br>
+        <select id="categorie" name="categorie">
+            <option value="">-- Choisissez une catégorie --</option>
+            <option value="web">Développement Web</option>
+            <option value="design">Design</option>
+            <option value="data">Data</option>
+        </select><br><br>
+
+        <!-- Choix : boutons radio -->
+        <p>Niveau :</p>
+        <input type="radio" id="debutant" name="niveau" value="debutant">
+        <label for="debutant">Débutant</label><br>
+
+        <input type="radio" id="intermediaire" name="niveau" value="intermediaire">
+        <label for="intermediaire">Intermédiaire</label><br>
+
+        <input type="radio" id="avance" name="niveau" value="avance">
+        <label for="avance">Avancé</label><br><br>
+
+        <!-- Choix : cases à cocher -->
+        <p>Outils utilisés :</p>
+        <input type="checkbox" id="html" name="outils" value="html">
+        <label for="html">HTML</label><br>
+
+        <input type="checkbox" id="css" name="outils" value="css">
+        <label for="css">CSS</label><br>
+
+        <input type="checkbox" id="js" name="outils" value="js">
+        <label for="js">JavaScript</label><br><br>
+
+        <!-- Bouton d'envoi -->
+        <input type="submit" value="Envoyer">
+
+    </form>
+
+</body>
+</html>
